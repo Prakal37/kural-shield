@@ -1,0 +1,13 @@
+.eval-wrap { max-width: 1100px; margin: 16px auto; padding: 18px; border-radius: 16px; background: rgba(255,255,255,0.96); color: #12263a; box-shadow: 0 8px 30px rgba(0,0,0,0.15); }
+.eval-head { display: flex; justify-content: space-between; align-items: center; }
+.eval-head h2 { margin: 0; }
+.eval-note { font-size: 14px; color: #4a5d70; }
+.eval-run, .eval-copy, .eval-close { padding: 10px 16px; border-radius: 10px; border: 0; background: #1b5fb4; color: #fff; font-weight: 600; cursor: pointer; }
+.eval-run:disabled { opacity: 0.6; cursor: wait; }
+.eval-close { background: #6b7c8f; }
+.eval-copy { margin-top: 10px; background: #2e7d32; }
+.eval-summary { margin: 14px 0; padding: 12px; border-radius: 10px; background: #eef6ff; }
+.eval-stats { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 6px; font-size: 14px; }
+.eval-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; }
+.eval-table th, .eval-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e3e9ef; }
+.eval-bad td { background: #ffe9e9; font-weight: 600; }
