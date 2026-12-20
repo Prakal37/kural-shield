@@ -87,3 +87,5 @@ body { display: block !important; margin: 0 !important; min-width: 0 !important;
 .ks-result-title, .ks-result-line, .ks-stop-list li { color: inherit !important; }
 .ks-result-title { text-shadow: none !important; }
 .ks-stop-list li { color: #1b1b1b !important; }
+#root { width: 100% !important; max-width: none !important; border: 0 !important; display: block !important; min-height: 0 !important; }
+html, body { width: 100% !important; }
