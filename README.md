@@ -33,6 +33,7 @@ flowchart LR
   D --> DB[(DynamoDB: scan log + alert cooldown)]
   D -->|HIGH, strong evidence, opt-in| S[SNS family alert]
   D --> W
+```
 
 
 Trust check. Genuine bank credit/debit alerts (masked account, no link), OTP messages with a "do not share" warning, and messages whose links are official domains are recognised first, so they are not flagged.
